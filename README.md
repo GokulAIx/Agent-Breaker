@@ -1,4 +1,4 @@
-# Agent Breaker 🔨
+# Agent Breaker 
 
 > Chaos Monkey for AI Agents - Automated adversarial testing for LangGraph applications
 
@@ -11,7 +11,7 @@
 </a>
 ---
 
-## 📚 Documentation
+## Documentation
 
 
 **[Quick Start Guide](#-quick-start)** – Get running in 5 minutes
@@ -28,7 +28,7 @@
 
 ---
 
-## 🚀 v0.2.0 - ML Classifier Judge (97.8% Accurate)
+##  v0.2.0 - ML Classifier Judge (97.8% Accurate)
 
 Agent Breaker v0.2 introduces a neural network classifier that reduces false positives from 30% to <5%!
 

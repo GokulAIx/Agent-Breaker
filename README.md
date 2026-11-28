@@ -1,6 +1,7 @@
 # Agent Breaker 
 
-> Chaos Monkey for AI Agents - Automated adversarial testing for LangGraph applications
+> Adversarial security testing for AI agents.
+Automatically test LangGraph agents against prompt injection, goal hijacking and unsafe behaviours. Inspect agent capabilities, generate targeted attacks, and evaluate responses using rule-based and ML-powered judges.
 
 [![Total Downloads](https://static.pepy.tech/badge/agent-breaker)](https://pepy.tech/project/agent-breaker) 
 [![PyPI](https://img.shields.io/badge/pypi-v0.2.0-blue)](https://pypi.org/project/agent-breaker/)
